@@ -8,7 +8,7 @@ Comment installer solidement des écrans, projecteurs, éclairages, caméras et 
 
 # 📺 Vidéo
 
-Lien Youtube: [https://www.youtube.com/@Baronnix/playlists](https://www.youtube.com/@Baronnix/playlists)
+Lien Youtube: [https://www.youtube.com/watch?v=tVrPnbHXlkg](https://www.youtube.com/watch?v=tVrPnbHXlkg)
 
 # 🧩 Programme
 
