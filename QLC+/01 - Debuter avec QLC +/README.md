@@ -16,6 +16,10 @@ L'objectif est de découvrir les fonctionnalités essentielles du logiciel et de
 - Créer une console virtuelle avec deux boutons.
 - Passer d'une scène à l'autre facilement.
 
+### 📺 Vidéo
+
+Lien Youtube: [https://www.youtube.com/watch?v=fwzp5xZ_b5I](https://www.youtube.com/watch?v=fwzp5xZ_b5I)
+
 ### Matériel nécessaire
 
 - Un ordinateur sous Windows, Linux ou macOS (dans ce tutoriel nous utiliserons Windows).
