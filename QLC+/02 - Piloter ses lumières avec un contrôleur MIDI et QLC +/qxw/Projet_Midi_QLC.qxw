@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Workspace>
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>5.3.1</Version>
+  <Author>labar</Author>
+ </Creator>
+ <Engine>
+  <InputOutputMap>
+   <BeatGenerator BeatType="Internal" BPM="120"/>
+   <NetworkServer Type="Native" AutoStart="False" Name="QLC+_A9FEDCEB" Password=""/>
+   <Universe Name="Universe 1" ID="0">
+    <Input Plugin="MIDI" Name="APC mini mk2" UID="USB\VID_09E8:PID_004F:MI_00\8:7DCB32A:0:0000" Line="2" Profile="Akai APC Mini mk2">
+     <PluginParameters initmessage="None" midichannel="16"/>
+    </Input>
+    <Output Plugin="DMX USB" Name="OPEN DMX (S/N: AI86ED2V)" UID="" Line="0">
+     <PluginParameters UniverseChannels="14"/>
+    </Output>
+    <Feedback Plugin="MIDI" Name="APC mini mk2" UID="USB\VID_09E8:PID_004F:MI_00\8:7DCB32A:0:0000" Line="3"/>
+   </Universe>
+   <Universe Name="Universe 2" ID="1">
+    <Input Plugin="MIDI" Name="TinyUSB MIDI" UID="USB\VID_303A:PID_1001:MI_00\6:23DAFC37:1:0000" Line="0">
+     <PluginParameters midichannel="1"/>
+    </Input>
+   </Universe>
+   <Universe Name="Universe 3" ID="2"/>
+   <Universe Name="Universe 4" ID="3"/>
+   <Universe Name="Universe 5" ID="4"/>
+  </InputOutputMap>
+  <Fixture>
+   <Manufacturer>Lixada</Manufacturer>
+   <Model>RGBW LED Mini Moving Head</Model>
+   <Mode>14 Channels</Mode>
+   <ID>0</ID>
+   <Name>RGBW LED Mini Moving Head [1]</Name>
+   <Universe>0</Universe>
+   <Address>0</Address>
+   <Channels>14</Channels>
+  </Fixture>
+  <Function ID="1" Type="Scene" Name="Scene Bleue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,100,5,255,8,255</FixtureVal>
+  </Function>
+  <Function ID="2" Type="Scene" Name="Scene Rouge">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,82,5,255,6,255</FixtureVal>
+  </Function>
+  <Monitor DisplayMode="0" ShowLabels="0">
+   <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   <ChannelStyle>0</ChannelStyle>
+   <ValueStyle>0</ValueStyle>
+   <Grid Width="5" Height="3" Depth="5" Units="0" POV="2"/>
+   <StageItem>0</StageItem>
+   <FxItem ID="0" XPos="1272.07" YPos="1330.8" ZPos="1000"/>
+  </Monitor>
+ </Engine>
+ <VirtualConsole>
+  <Frame Caption="Page 1">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+   <SoloFrame Caption="Cadre de solos 3" ID="2">
+    <WindowState Visible="True" X="191" Y="235" Width="245" Height="245"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>True</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="Rouge" ID="1">
+     <WindowState Visible="True" X="132" Y="103" Width="103" Height="88"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="2"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="0" Channel="185" LowerValue="10" UpperValue="10" LowerParams="6" UpperParams="14" MonitorParams="6"/>
+     <Input ID="0" Universe="1" Channel="129"/>
+    </Button>
+    <Button Caption="Bleu" ID="5">
+     <WindowState Visible="True" X="14" Y="103" Width="103" Height="88"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="1"/>
+     <Action>Toggle</Action>
+     <Input ID="0" Universe="0" Channel="184" LowerValue="90" UpperValue="90" LowerParams="6" UpperParams="14" MonitorParams="6"/>
+    </Button>
+   </SoloFrame>
+   <Slider Caption="Fader 5" ID="4" WidgetStyle="Slider" InvertedAppearance="false">
+    <WindowState Visible="True" X="603" Y="265" Width="73" Height="196"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Input ID="0" Universe="0" Channel="48"/>
+    <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+    <Level LowLimit="0" HighLimit="255" Value="0">
+     <Channel Fixture="0">2</Channel>
+    </Level>
+   </Slider>
+   <Button Caption="Bleu" ID="6">
+    <WindowState Visible="True" X="795" Y="368" Width="103" Height="88"/>
+    <Appearance>
+     <BackgroundColor>4282664004</BackgroundColor>
+    </Appearance>
+    <Function ID="1"/>
+    <Action>Toggle</Action>
+    <Input ID="0" Universe="1" Channel="128"/>
+   </Button>
+  </Frame>
+  <Frame Caption="Page 2">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+  </Frame>
+  <Frame Caption="Page 3">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+  </Frame>
+  <Frame Caption="Page 4">
+   <Appearance>
+    <Font>Roboto Condensed,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
+   </Appearance>
+   <WindowState Visible="True" X="0" Y="0" Width="1920" Height="1080"/>
+   <AllowResize>False</AllowResize>
+   <ShowHeader>False</ShowHeader>
+   <ShowEnableButton>True</ShowEnableButton>
+   <Collapsed>False</Collapsed>
+   <Disabled>False</Disabled>
+  </Frame>
+ </VirtualConsole>
+</Workspace>
