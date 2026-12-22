@@ -22,6 +22,10 @@ Nous verrons deux solutions :
 - Déclencher les scènes rouge et bleue avec des boutons physiques.
 - Réutiliser cette configuration pour piloter d'autres projecteurs et scènes.
 
+# 📺 Vidéo
+
+Lien Youtube: [https://www.youtube.com/watch?v=QwsOJeQ52QE](https://www.youtube.com/watch?v=QwsOJeQ52QE)
+
 ## 🧰 Matériel et prérequis
 
 ### Matériel nécessaire
